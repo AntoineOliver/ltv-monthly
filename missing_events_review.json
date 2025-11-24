@@ -1,0 +1,100 @@
+[
+  {
+    "status": "missing_in_B2",
+    "reason": "event does not exist in B2",
+    "expected": {
+      "CustomerID": 883281,
+      "ContentID": 28075,
+      "Quantity": 1,
+      "EventDate": "2025-08-01T09:52:01Z",
+      "OrderID": {
+        "Int64": 0,
+        "Valid": false
+      }
+    }
+  },
+  {
+    "status": "missing_in_B2",
+    "reason": "event does not exist in B2",
+    "expected": {
+      "CustomerID": 853117,
+      "ContentID": 27907,
+      "Quantity": 5,
+      "EventDate": "2025-08-01T10:41:02Z",
+      "OrderID": {
+        "Int64": 0,
+        "Valid": false
+      }
+    }
+  },
+  {
+    "status": "missing_in_B2",
+    "reason": "event does not exist in B2",
+    "expected": {
+      "CustomerID": 879550,
+      "ContentID": 27907,
+      "Quantity": 2,
+      "EventDate": "2025-08-01T10:06:43Z",
+      "OrderID": {
+        "Int64": 0,
+        "Valid": false
+      }
+    }
+  },
+  {
+    "status": "missing_in_B2",
+    "reason": "event does not exist in B2",
+    "expected": {
+      "CustomerID": 883284,
+      "ContentID": 28075,
+      "Quantity": 1,
+      "EventDate": "2025-08-01T10:34:48Z",
+      "OrderID": {
+        "Int64": 0,
+        "Valid": false
+      }
+    }
+  },
+  {
+    "status": "missing_in_B2",
+    "reason": "event does not exist in B2",
+    "expected": {
+      "CustomerID": 883281,
+      "ContentID": 28038,
+      "Quantity": 2,
+      "EventDate": "2025-08-01T09:52:01Z",
+      "OrderID": {
+        "Int64": 0,
+        "Valid": false
+      }
+    }
+  },
+  {
+    "status": "missing_in_B2",
+    "reason": "event does not exist in B2",
+    "expected": {
+      "CustomerID": 883284,
+      "ContentID": 28038,
+      "Quantity": 1,
+      "EventDate": "2025-08-01T10:34:48Z",
+      "OrderID": {
+        "Int64": 0,
+        "Valid": false
+      }
+    }
+  },
+  {
+    "status": "missing_in_B2",
+    "reason": "event does not exist in B2",
+    "expected": {
+      "CustomerID": 883284,
+      "ContentID": 27758,
+      "Quantity": 1,
+      "EventDate": "2025-08-01T10:34:48Z",
+      "OrderID": {
+        "Int64": 0,
+        "Valid": false
+      }
+    }
+  }
+]

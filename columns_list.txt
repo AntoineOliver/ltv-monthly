@@ -1,0 +1,29 @@
+=== Customer ===
+CustomerID | bigint unsigned | NO | PRI |  | auto_increment
+ClientCustomerID | bigint unsigned | NO | UNI |  | 
+SourceFileCreationDate | timestamp | NO |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+InsertDate | timestamp | NO |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+StringClientCustomerID | varchar(255) | YES |  |  | 
+
+=== CustomerEventData ===
+EventDataID | bigint unsigned | NO | UNI |  | auto_increment
+EventTypeID | smallint unsigned | NO | PRI |  | 
+EventID | bigint unsigned | NO | MUL |  | 
+EventKey | varchar(32) | NO | PRI |  | 
+ContentID | int unsigned | YES | MUL |  | 
+CustomerID | bigint unsigned | NO |  |  | 
+EventDate | timestamp | NO |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+Digest | varchar(1000) | YES |  |  | 
+Discount | decimal(8,2) | YES |  |  | 
+Quantity | smallint unsigned | YES |  |  | 
+SourceFileCreationDate | timestamp | NO |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+InsertDate | timestamp | NO |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+OrderName | varchar(100) | YES |  |  | 
+
+=== ContentPrice ===
+ContentPriceID | mediumint unsigned | NO | UNI |  | auto_increment
+ContentID | int unsigned | NO | PRI |  | 
+PriceHisto | varchar(16000) | NO |  |  | 
+SourceFileCreationDate | timestamp | NO |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+InsertDate | timestamp | NO |  | CURRENT_TIMESTAMP | DEFAULT_GENERATED
+
