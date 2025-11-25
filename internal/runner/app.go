@@ -23,7 +23,7 @@ func logInfo(format string, args ...interface{}) {
 func Run(conn *sql.DB, startMonth, endMonth string, debug bool) error {
 	logInfo("Début du traitement LTV")
 
-	// --- Étape 0 : gestion DSN sécurisé ---
+	//  gestion DSN sécurisé
 	dsnEnv := os.Getenv("LTV_DSN")
 	if dsnEnv != "" && conn == nil {
 		var err error
@@ -35,7 +35,7 @@ func Run(conn *sql.DB, startMonth, endMonth string, debug bool) error {
 		logInfo("Connexion DB établie via variable d'environnement")
 	}
 
-	// 1) compute observation date = first day of current month at 00:00 UTC
+	// 1) compute observation date = first day of current month UTC
 	now := time.Now().UTC()
 	observationDate := time.Date(now.Year(), now.Month(), 1, 0, 0, 0, 0, time.UTC)
 	windowEnd := observationDate // exclusive

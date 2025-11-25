@@ -14,7 +14,6 @@ import (
 // parsePriceFromPriceHisto — documentation "lite"
 // -----------------------------------------------------------------------------
 // Extrait le prix actuel d'un champ PriceHisto dans différents formats.
-// Aucun changement de logique : parsing JSON, tableau, chaîne avec ; ou :
 // ----------------------------------------------------------------------------- 
 func parsePriceFromPriceHisto(ph string) float64 {
 	ph = strings.TrimSpace(ph)
@@ -126,7 +125,7 @@ func parsePriceFromPriceHisto(ph string) float64 {
 }
 
 // -----------------------------------------------------------------------------
-// BuildPriceMap — version documentée + logs
+// BuildPriceMap
 // -----------------------------------------------------------------------------
 func BuildPriceMap(priceHistoMap map[int64]string) map[int64]float64 {
 
@@ -144,7 +143,7 @@ func BuildPriceMap(priceHistoMap map[int64]string) map[int64]float64 {
 }
 
 // -----------------------------------------------------------------------------
-// ComputeRevenueMap — version améliorée
+// ComputeRevenueMap
 // -----------------------------------------------------------------------------
 func ComputeRevenueMap(events []db.EventRow, priceMap map[int64]float64) map[int64]float64 {
 

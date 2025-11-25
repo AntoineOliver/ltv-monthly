@@ -11,10 +11,6 @@ import (
 // -----------------------------------------------------------------------------
 // Calcule la LTV moyenne par cohorte.
 // revenueMap : doit contenir revenue[customerID] déjà calculé.
-//
-// Spécificités ajoutées :
-//   - Logs détaillés
-//   - Aucune logique modifiée
 // -----------------------------------------------------------------------------
 func CalculateLTVFromData(
 	cohorts map[string]*models.Cohort,

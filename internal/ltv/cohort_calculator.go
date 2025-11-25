@@ -14,10 +14,6 @@ import (
 // Construit les cohortes mensuelles entre startMonth et endMonth (inclus).
 // firstOrders : map[customerID] => date de première commande.
 //
-// Règles :
-//  - Aucun changement de logique métier
-//  - Logs horodatés (INFO, WARNING, ERROR)
-//  - Pas de dépendances externes
 // -----------------------------------------------------------------------------
 func BuildCohortsFromFirstOrders(firstOrders map[int64]time.Time, startMonth, endMonth string) (map[string]*models.Cohort, error) {
 

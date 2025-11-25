@@ -13,10 +13,6 @@ import (
 	----------------
 	Récupère la première commande (EventTypeID = 6) de chaque client.
 
-	Respect des contraintes :
-	✓ Pas de JOIN
-	✓ Query simple
-	✓ Logging verbose si activé via le runner
 */
 func GetFirstOrders(conn *sql.DB) (map[int64]time.Time, error) {
 
@@ -75,12 +71,6 @@ type EventRow struct {
 	-------------------
 	Récupère les événements (EventTypeID = 6) dans un intervalle [from, to[.
 
-	Logs :
-	- info début
-	- progression toutes les X lignes
-	- info fin
-
-	Pas de JOIN (respect consigne).
 */
 func GetEventsBetween(conn *sql.DB, from, to time.Time) ([]EventRow, error) {
 
@@ -142,10 +132,6 @@ func GetEventsBetween(conn *sql.DB, from, to time.Time) ([]EventRow, error) {
 	----------------
 	Récupère le PriceHisto pour une liste de ContentID.
 
-	Respect consignes :
-	- pas de JOIN
-	- logs
-	- gestion de la taille du batch
 */
 func GetContentPrices(conn *sql.DB, contentIDs []int64) (map[int64]string, error) {
 
